@@ -22,6 +22,7 @@
 ## このフォルダのプログラム
 
 - `install-timers.sh` — 声の時間の起動・停止のタイマーを入れる（VM の中で root で実行）。時刻は `VOICE_START`・`VOICE_STOP` で変えられる
+- `systemd/` — `install-timers.sh` が作る4つの unit ファイル（`voicevox-start.service`・`voicevox-start.timer`・`voicevox-stop.service`・`voicevox-stop.timer`）の見本。例の時刻は開始 18:00・停止 23:00。`__VOICEVOX_RUN__` は ENGINE の起動ファイルのパスに置き換わる部分
 - `synth.py` — 文を1つの MP3 にする。声の番号と速さは `VOICEVOX_SPEAKER`・`VOICEVOX_SPEED` で変えられる。使うには ffmpeg が要る
 
 ## 先に確かめること（Muse に聞く）
@@ -39,6 +40,7 @@ Muse のメインのチャットで、上から順に頼みます。
 2. 「このリポジトリの harness/voice/ を `~/workspace/tools/voicevox/` に置いて、install-timers.sh でタイマーを入れて。時刻は ○時から○時」
 3. 「声の設定（声の番号・速さ・時間帯）を TOOLS.md に書いて。差分を見せて、反映してと言ったら書いて」
 4. 「声の時間のあいだは、短い要約の文と、synth.py で作った声のメモ（MP3 をチャットに添付）のセットで返して」
+   - 入れる前に、`systemd/` の4つのファイルで、何が入るかを見られます。エンジンは声の時間だけ上げ下げする形（開始のタイマーで起動、停止のタイマーで停止）で、常駐させるサービスは入れません
 5. できたかの確かめ: 声の時間に何か質問して、短い文と MP3 が1つ届けば完成
 
 時刻・声の種類・速さは例です。自分の生活に合わせて変えてください。

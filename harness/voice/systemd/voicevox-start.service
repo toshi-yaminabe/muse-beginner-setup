@@ -1,0 +1,5 @@
+[Unit]
+Description=Start VOICEVOX ENGINE for the voice window
+[Service]
+Type=simple
+ExecStart=__VOICEVOX_RUN__ --host 127.0.0.1 --port 50021

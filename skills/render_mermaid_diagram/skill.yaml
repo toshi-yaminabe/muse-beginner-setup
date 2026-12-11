@@ -1,0 +1,5 @@
+name: render_mermaid_diagram
+title: Render a Mermaid diagram as an image
+description: When explaining a flow or a relationship, write the diagram in Mermaid, turn it into an image, and attach the image to the chat instead of describing it in words.
+category: Work and knowledge
+include_in_prompt: true

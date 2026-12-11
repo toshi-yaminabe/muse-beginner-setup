@@ -44,7 +44,7 @@ docs/02-muse-files.md          Muse のファイルと読み込みの仕組み
 templates/                     SOUL.md・IDENTITY.md・AGENTS.md・USER.md の育った例
 harness/voice/                 声の仕組み（必ず入れる）
 harness/darui-list/            だるいことリスト（必ず入れる）
-skills/                        カスタムスキルの育った例（3本）
+skills/                        カスタムスキル（育った例3本・だるいことからスキル案・図を画像に）
 options/                       聞いてから入れるもの
 ```
 

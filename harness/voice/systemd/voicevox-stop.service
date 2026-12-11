@@ -1,0 +1,5 @@
+[Unit]
+Description=Stop VOICEVOX ENGINE at the end of the voice window
+[Service]
+Type=oneshot
+ExecStart=/bin/systemctl stop voicevox-start.service
