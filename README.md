@@ -44,4 +44,7 @@ options/                       聞いてから入れるもの
 
 ## ライセンス
 
-文章とひな形は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) です。出典を書けば、自由に直して配れます。
+- 文章とひな形: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。出典を書けば、自由に直して配れます
+- プログラム（`*.py`・`*.sh`）: [MIT](LICENSE)
+- templates/SOUL.md の一部の言い回し（genuinely helpful・resourceful before asking など）は、OpenClaw の SOUL のひな形を元にした Muse の既定の文面に由来します
+- 声は VOICEVOX を使います。VOICEVOX と各キャラクターの利用規約に従ってください

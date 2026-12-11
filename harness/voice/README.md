@@ -48,7 +48,7 @@ Muse のメインのチャットで、上から順に頼みます。
 ```
 ## Voice (VOICEVOX)
 - Engine: VOICEVOX ENGINE (Linux CPU), 127.0.0.1:50021. Not kept running.
-- Window: start at 17:00, stop at 02:45 by timers. Outside the window, start only when the user asks for voice.
+- Window: start at 17:00, stop at 23:00 by timers (example times). Outside the window, start only when the user asks for voice.
 - Voice: speaker <ID>, speed 1.1x. Read English words in katakana.
 - In the window, reply with a short summary text and a longer voice memo as a set.
 - Do not add a service that keeps the engine running, and do not add a watchdog.
@@ -59,6 +59,7 @@ Muse のメインのチャットで、上から順に頼みます。
 
 ## 気をつけること
 
+- 既定の声は番号3（ずんだもん・ノーマル）です。そのまま人に聞かせるときの表記は「VOICEVOX:ずんだもん」。声を変えたら、その声の規約と表記に従ってください
 - VOICEVOX は声（キャラクター）ごとに利用規約があります。声のメモを人に聞かせる・公開するときは、使う声の規約を確かめ、「VOICEVOX:キャラクター名」のクレジットを付けてください
 - 起動・停止が止まったときに備えた見回りは足さないでください。見回りそのものが Muse の手間（トークン）を使います。止まったら、次に声を頼んだときに起動してもらえば足ります
 
