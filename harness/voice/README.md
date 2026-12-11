@@ -6,7 +6,7 @@
 ## どう動くか
 
 ```
-決めた時刻（例: 17:00） 声のエンジンを起動する
+決めた時刻（例: 夕方）  声のエンジンを起動する
         ↓
 声の時間のあいだ     返事 = 短い要約の文 ＋ 長めの声のメモ
         ↓
@@ -27,7 +27,7 @@
 ## 先に確かめること（Muse に聞く）
 
 - 「VM で root のコマンドと systemd のタイマーが使えるか確かめて」— 使えなければ、タイマーの代わりに Muse の定期タスクで起動・停止してもらう
-- 「VM の今の時刻とタイムゾーンを `date` で見せて」— タイマーは VM の時刻で動く。VM が UTC なら、日本の17時は UTC の8時
+- 「VM の今の時刻とタイムゾーンを `date` で見せて」— タイマーは VM の時刻で動く。VM が UTC なら、日本の18時は UTC の9時
 - 「VM に空き容量（2GB ほど）とネットへの出口があるか確かめて」
 
 ## 入れ方（Muse への頼み方）
@@ -48,7 +48,7 @@ Muse のメインのチャットで、上から順に頼みます。
 ```
 ## Voice (VOICEVOX)
 - Engine: VOICEVOX ENGINE (Linux CPU), 127.0.0.1:50021. Not kept running.
-- Window: start at 17:00, stop at 23:00 by timers (example times). Outside the window, start only when the user asks for voice.
+- Window: start at 18:00, stop at 23:00 by timers (example times). Outside the window, start only when the user asks for voice.
 - Voice: speaker <ID>, speed 1.1x. Read English words in katakana.
 - In the window, reply with a short summary text and a longer voice memo as a set.
 - Do not add a service that keeps the engine running, and do not add a watchdog.
