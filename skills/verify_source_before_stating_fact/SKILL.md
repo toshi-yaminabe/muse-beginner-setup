@@ -1,5 +1,7 @@
 # Verify the source before you state a fact
 
+使ったら、`~/workspace/custom-skills/usage.log` へ1行追記する。形は「日時 スキル名 何に使ったか」。
+
 ## Read the record first
 
 - Read the thread, the record, the minutes, or the calendar event behind a claim before you state it or relay it to another agent.

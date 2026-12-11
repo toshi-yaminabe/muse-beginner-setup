@@ -1,5 +1,7 @@
 # Take the simplest check
 
+使ったら、`~/workspace/custom-skills/usage.log` へ1行追記する。形は「日時 スキル名 何に使ったか」。
+
 ## The rule
 
 確認は、答えが取れる一番簡単な取り方で取る。

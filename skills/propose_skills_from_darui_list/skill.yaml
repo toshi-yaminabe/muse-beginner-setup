@@ -1,0 +1,5 @@
+name: propose_skills_from_darui_list
+title: Propose skills from the darui list
+description: Pick patterns that appear twice or more in the recorded darui list, draft a skill for each from the template, and install only what the user approves. Count proposals, adoptions and uses to judge whether skills can be made automatically.
+category: Learning and customization
+include_in_prompt: true

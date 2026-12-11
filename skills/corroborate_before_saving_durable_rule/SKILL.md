@@ -1,5 +1,7 @@
 # Corroborate before you save a durable rule
 
+使ったら、`~/workspace/custom-skills/usage.log` へ1行追記する。形は「日時 スキル名 何に使ったか」。
+
 ## Require corroboration before you save
 
 - Save a preference or rule to durable memory only when the user states it in words or when you have seen the same preference in at least two distinct occasions.
