@@ -24,5 +24,10 @@ Notion をつないでいる人は、質問ストックの正本を Notion の�
 - `check.py` — Notion の正本と手元の写しを、リンク単位で突き合わせる。一致なら「一致」だけ、食い違いがあれば内訳を出す
 - 設定は `config.json`（`config.example.json` を写して、自分のページ ID とファイルの場所を書く）
 - どちらも Muse の VM の Notion コネクタ（`notion-cli`）を使う。Notion をつないでいない Muse では動かない
+- 質問の行にはリンクを必ず付ける（リンクで突き合わせるため）
+- `seed.py` は Notion の「メモリ」（Notion AI がその人について覚えておく場所）の下にページを作る。別の場所に置きたければ Muse に直してもらう
 
-頼み方: 「check.py を1日1回深夜に動かして。一致なら何もしないで、差分があったときだけ私に知らせて」
+頼み方:
+1. 「options/question-stock/ を VM の `~/workspace/question-stock-sync/` に置いて。notion-cli の場所を確かめて config.json に書いて」
+2. 「seed.py で Notion に正本のページを作って、できたページの ID を config.json に書いて」
+3. 「check.py を1日1回深夜に動かして。一致なら何もしないで、差分があったときだけ私に知らせて」（定期タスクの型が要る）
