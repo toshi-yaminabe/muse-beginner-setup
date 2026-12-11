@@ -1,0 +1,5 @@
+name: verify_source_before_stating_fact
+title: Verify the source before you state a fact
+description: Name the source for each factual claim and adjudicate conflicting sources before you state or relay it.
+category: Work and knowledge
+include_in_prompt: true

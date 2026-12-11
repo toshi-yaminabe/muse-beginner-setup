@@ -1,0 +1,7 @@
+{
+  "notion_cli": "/opt/hatch/bin/notion-cli",
+  "link_pattern": "https?://\\S+",
+  "targets": [
+    {"name": "仕事", "page_id": "<Notion の正本ページの ID>", "md_path": "<Muse の VM の QUESTION_STOCK.md のパス>"}
+  ]
+}

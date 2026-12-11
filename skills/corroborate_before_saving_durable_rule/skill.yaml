@@ -1,0 +1,5 @@
+name: corroborate_before_saving_durable_rule
+title: Corroborate before you save a durable rule
+description: Check corroboration before you write a preference or rule into durable memory, so one reaction or one observation never becomes a standing rule.
+category: Learning and customization
+include_in_prompt: true

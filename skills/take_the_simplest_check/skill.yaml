@@ -1,0 +1,5 @@
+name: take_the_simplest_check
+title: Take the simplest check
+description: When checking a screen, a sheet, or a page, take the answer in the simplest way that gets it — one look at the screen, or one bulk grab — instead of reading element by element.
+category: Work and knowledge
+include_in_prompt: true
