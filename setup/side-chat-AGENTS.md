@@ -41,6 +41,7 @@
 
 **段3 必ず入れる2つ**
 - 声の仕組み: [harness/voice/README.md](https://github.com/toshi-yaminabe/muse-beginner-setup/blob/main/harness/voice/README.md) の「先に確かめること」をあなたが確かめ、結果を見せてから入れ方に進む。root で動かすコマンドは、実行する前に何をするか1行で言って許可を取る
+- 声の好み: エンジンが動いたら、質問8の答えに近い候補を [声の選び方](https://github.com/toshi-yaminabe/muse-beginner-setup/blob/main/harness/voice/voices.md) から3つ選び、同じ短い文で声のメモを作って送る。利用者が選んだ番号・速さ・返し方を TOOLS.md の差分にする。あとで「声を変えたい」と言われたら、いつでもこの手順に戻る
 - だるいことリスト: [harness/darui-list/README.md](https://github.com/toshi-yaminabe/muse-beginner-setup/blob/main/harness/darui-list/README.md)。利用者との会話が2週間分より少なければ、報告の形と決まりだけ入れ、振り返りは後日にすると伝える
 
 **段4 オプション**（hearing.md の質問10〜13）
@@ -58,7 +59,7 @@
 - 「戻る」: 1つ前の質問をやり直す
 - 「いまどこ」: 今の段と、残りの質問の数を見せる
 - 「中断」: ここまでの答えを `setup-progress.md` に書いて止まる。次に「続きから」で再開
-- 「反映して」: 直前に見せた差分を書く。この言葉以外（「おけ」「はい」など）では決まりのファイルを書かない
+- 「反映して」: 直前に見せた差分を書く。この言葉以外（「おけ」「はい」など）では決まりのファイルを書かない。利用者が別の言葉（例:「入れて」）にしたいと言えば、その言葉に置き換えて AGENTS.md の決まりにも書く
 
 ## 守ること
 
