@@ -9,7 +9,7 @@
   - 元の失敗: 本人が確認済みの内容を、自分の疑いだけでひっくり返した
 - `take_the_simplest_check` — 確認は、答えが取れる一番簡単な取り方で取る（画面の画像1枚、全選択コピペ）
   - 元の失敗: 確認の取り方を相手任せにして、一番手間のかかる取り方が選ばれ、遅くなった
-- `propose_skills_from_darui_list` — 記録されただるいことのうち、同じパターンが2回以上あるものからスキルの案を作り、`~/workspace/custom-skills/` に下書きする。本人に差分を見せ、「反映して」と言われた案だけ入れる。案を出した数・採った数・入れた後に使われた回数を数え、「自動で作れるか」の判断材料にする
+- `propose_skills_from_darui_list` — 記録されただるいことのうち、同じパターンが2回以上あるものからスキルの案を作り、`~/workspace/custom-skills/` に下書きする。本人に差分を見せ、「反映して」と言われた案だけ入れる。入れる前と後の14日で同じパターンの出来事が減ったかを数え、減らないものは外す（スキルは文章なので、作れば直るとは考えず、効くかを確かめる検証として使う）
   - 前提: [だるいことリスト](../harness/darui-list/README.md)に記録がたまっていること。ひな形は仕組み側の `/opt/muse/skills/custom-connector-setup/templates/skill/`
 - `render_mermaid_diagram` — 流れや関係を説明するとき、Mermaid で図を書き、画像にしてチャットに添付する。プログラム（`tools/`）つき
   - 前提: Node.js と、mermaid-cli・puppeteer（Muse に頼んで入れる。頼み方は SKILL.md）
