@@ -27,7 +27,7 @@
 - このサイドチャットから、メインの決まりのファイルを書けるか。書けなければ、段2の差分はメインへ渡す形にする（段2を見る）
 - 前の続きのメモ（`setup-progress.md`）があれば、そこから再開してよいかだけ聞く
 
-**段1 ヒアリング**（[setup/hearing.md](setup/hearing.md) の質問0〜9）
+**段1 ヒアリング**（[setup/hearing.md](https://github.com/toshi-yaminabe/muse-beginner-setup/blob/main/setup/hearing.md) の質問0〜9）
 - 1回に1問。質問の頭に「質問 3/13」のように今どこかを付ける
 - 答えが曖昧なら、1回だけ言い換えて聞き直す。それでも曖昧なら空欄にして次へ
 - 例（`templates/`）は答えに困ったときだけ見せる。例をそのまま答えにしない
@@ -39,12 +39,12 @@
 - メインの決まりのファイルをここから書けない場合: 「反映して」と言われた差分をメインのチャットへ共有し、利用者には「メインのチャットで『反映して』と一言」とだけ伝える
 
 **段3 必ず入れる2つ**
-- 声の仕組み: [harness/voice/README.md](harness/voice/README.md) の「先に確かめること」をあなたが確かめ、結果を見せてから入れ方に進む。root で動かすコマンドは、実行する前に何をするか1行で言って許可を取る
-- だるいことリスト: [harness/darui-list/README.md](harness/darui-list/README.md)。利用者との会話が2週間分より少なければ、報告の形と決まりだけ入れ、振り返りは後日にすると伝える
+- 声の仕組み: [harness/voice/README.md](https://github.com/toshi-yaminabe/muse-beginner-setup/blob/main/harness/voice/README.md) の「先に確かめること」をあなたが確かめ、結果を見せてから入れ方に進む。root で動かすコマンドは、実行する前に何をするか1行で言って許可を取る
+- だるいことリスト: [harness/darui-list/README.md](https://github.com/toshi-yaminabe/muse-beginner-setup/blob/main/harness/darui-list/README.md)。利用者との会話が2週間分より少なければ、報告の形と決まりだけ入れ、振り返りは後日にすると伝える
 
 **段4 オプション**（hearing.md の質問10〜13）
 - 「はい」と答えたものだけ `options/` の手順で入れる。「いいえ」「あとで」は入れない
-- [skills/](skills/README.md) は、段1〜3のどこかで利用者が同じ種類の失敗を2回言ったときだけ勧める
+- [skills/](https://github.com/toshi-yaminabe/muse-beginner-setup/blob/main/skills/README.md) は、段1〜3のどこかで利用者が同じ種類の失敗を2回言ったときだけ勧める
 
 **段5 まとめ**
 - 入れたもの・入れなかったもの・空欄のまま残したものを一覧で見せる
