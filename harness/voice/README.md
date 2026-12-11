@@ -22,7 +22,7 @@
 ## このフォルダのプログラム
 
 - `install-timers.sh` — 声の時間の起動・停止のタイマーを入れる（VM の中で root で実行）。時刻は `VOICE_START`・`VOICE_STOP` で変えられる
-- `systemd/` — `install-timers.sh` が作る4つの unit ファイル（`voicevox-start.service`・`voicevox-start.timer`・`voicevox-stop.service`・`voicevox-stop.timer`）の見本。例の時刻は開始 18:00・停止 23:00。`__VOICEVOX_RUN__` は ENGINE の起動ファイルのパスに置き換わる部分
+- `systemd/` — `install-timers.sh` が作る4つの unit ファイル（`voicevox-start.service`・`voicevox-start.timer`・`voicevox-stop.service`・`voicevox-stop.timer`）の見本。例の時刻は開始 18:00・停止 03:00（深夜3時）。`__VOICEVOX_RUN__` は ENGINE の起動ファイルのパスに置き換わる部分
 - `synth.py` — 文を1つの MP3 にする。声の番号と速さは `VOICEVOX_SPEAKER`・`VOICEVOX_SPEED` で変えられる。使うには ffmpeg が要る
 
 ## 先に確かめること（Muse に聞く）
@@ -37,8 +37,8 @@ Muse のメインのチャットで、上から順に頼みます。
 
 1. 「VOICEVOX ENGINE の Linux CPU 版を公式の GitHub（VOICEVOX/voicevox_engine の Releases）から入れて、展開した中の `run` が `~/workspace/tools/voicevox/engine/linux-cpu-x64/run` になるように置いて。127.0.0.1:50021 で起動できるか確かめて」
    - あわせて「ffmpeg を入れて」（synth.py が MP3 を作るのに使う）
-2. 「このリポジトリの harness/voice/ を `~/workspace/tools/voicevox/` に置いて、install-timers.sh でタイマーを入れて。時刻は ○時から○時」
-3. 声を選ぶ: [声の選び方](voices.md) の候補から3つを試し聞きし、気に入った番号と速さを決める
+2. 「このリポジトリの harness/voice/ を `~/workspace/tools/voicevox/` に置いて、install-timers.sh でタイマーを入れて。始めるのは○時から、止めるのは深夜3時」
+3. 声を選ぶ: 公式ページのキャラクター一覧（https://voicevox.hiroshiba.jp/#characters）でサンプルボイスを聞き、気に入った声を2〜3伝えて、自分の Muse で聞き比べて決める（[声の選び方](voices.md)）
 4. 「声の設定（声の番号・速さ・時間帯）を TOOLS.md に書いて。差分を見せて、反映してと言ったら書いて」
 5. 「声の時間のあいだは、短い要約の文と、synth.py で作った声のメモ（MP3 をチャットに添付）のセットで返して」
    - 入れる前に、`systemd/` の4つのファイルで、何が入るかを見られます。エンジンは声の時間だけ上げ下げする形（開始のタイマーで起動、停止のタイマーで停止）で、常駐させるサービスは入れません
@@ -51,7 +51,7 @@ Muse のメインのチャットで、上から順に頼みます。
 ```
 ## Voice (VOICEVOX)
 - Engine: VOICEVOX ENGINE (Linux CPU), 127.0.0.1:50021. Not kept running.
-- Window: start at 18:00, stop at 23:00 by timers (example times). Outside the window, start only when the user asks for voice.
+- Window: start at the chosen hour (e.g. 18:00), stop at 03:00 by timers. Outside the window, start only when the user asks for voice.
 - Voice: speaker <ID>, speed 1.1x. Read English words in katakana.
 - In the window, reply with a short summary text and a longer voice memo as a set.
 - Do not add a service that keeps the engine running, and do not add a watchdog.
@@ -62,7 +62,6 @@ Muse のメインのチャットで、上から順に頼みます。
 
 ## 気をつけること
 
-- 既定の声は番号3（ずんだもん・ノーマル）です。そのまま人に聞かせるときの表記は「VOICEVOX:ずんだもん」。声を変えたら、その声の規約と表記に従ってください
 - VOICEVOX は声（キャラクター）ごとに利用規約があります。声のメモを人に聞かせる・公開するときは、使う声の規約を確かめ、「VOICEVOX:キャラクター名」のクレジットを付けてください
 - 起動・停止が止まったときに備えた見回りは足さないでください。見回りそのものが Muse の手間（トークン）を使います。止まったら、次に声を頼んだときに起動してもらえば足ります
 

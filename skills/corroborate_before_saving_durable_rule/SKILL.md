@@ -1,6 +1,6 @@
 # Corroborate before you save a durable rule
 
-使ったら、`~/workspace/custom-skills/usage.log` へ1行追記する。形は「日時 スキル名 何に使ったか」。
+使ったら、`~/workspace/custom-skills/usage.log` が無ければ作ってから、1行追記する。形は「日時 スキル名 何に使ったか」。
 
 ## Require corroboration before you save
 

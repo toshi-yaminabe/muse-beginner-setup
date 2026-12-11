@@ -4,7 +4,7 @@
 使い方: python3 synth.py <文のファイル(UTF-8)> <出力.mp3>
 設定（環境変数。無ければ既定値）:
   VOICEVOX_URL      既定 http://127.0.0.1:50021
-  VOICEVOX_SPEAKER  声の番号。既定 3（ずんだもん・ノーマル）。一覧は <VOICEVOX_URL>/speakers
+  VOICEVOX_SPEAKER  声の番号。既定 3。一覧は <VOICEVOX_URL>/speakers
   VOICEVOX_SPEED    速さ。既定 1.1
 長い文は「。」で区切って180文字ほどのかたまりに分けて合成し、つないでから ffmpeg で MP3 にする。
 """
